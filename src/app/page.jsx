@@ -1,3 +1,5 @@
 export default function Home() {
-	return null;
+	return (
+		<h1>Hello, Next.js!</h1>
+	);
 }

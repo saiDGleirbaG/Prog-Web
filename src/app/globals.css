@@ -124,22 +124,22 @@ html[data-theme="dark"] #menu-button img {
     margin-left: 10px;
 }
 
-.vocaloid-entry {
+.page-entry {
     display: flex;
     align-items: flex-start;
     gap: 20px;
     margin-bottom: 20px;
 }
 
-.vocaloid-page {
-    font-size: 20px;
+.main-page {
+    font-size: 18px;
 }
 
-.vocaloid-entry img {
+.page-entry img {
     flex-shrink: 0;
 }
 
-.vocaloid-entry p {
+.page-entry p {
     margin: 0;
 }
 

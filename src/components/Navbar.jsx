@@ -3,6 +3,8 @@
 import Image from "next/image";
 import { useState } from "react";
 import Darkmode from "./DarkMode";
+import ReadMode from "./ReadMode";
+import Link from "next/link";
 
 export default function Navbar() {
     const [isSidebarOpen, setIsSidebarOpen] = useState(false);
@@ -18,8 +20,14 @@ export default function Navbar() {
             </nav>
 
             <nav id="navbar-lateral" className={isSidebarOpen ? "open" : ""}>
+                <div>
+                    <p><Link href="/">Home</Link></p>
+                    <p><Link href="/vocaloidPage">Vocaloid</Link></p>
+                    <p><Link href="/genshinPage">Genshin Impact</Link></p>
+                </div>
                 <div className="darkmode-control">
                     <Darkmode />
+                    <ReadMode />
                 </div>
             </nav>
         </>

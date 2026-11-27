@@ -12,7 +12,7 @@ export default function RootLayout({ children }) {
 		<html lang="pt-BR">
 			<body>
 				<Navbar />
-				{children}
+				<main id="page-content">{children}</main>
 			</body>
 		</html>
 	);
